@@ -9,6 +9,7 @@ Gestion des article
 * Consulté les articles existant  
 * Modifier un article déjà posté  
 * Supprimer un article
+
 Voter pour un article(maximum 1 fois)  
 Commenter un article  
 Supprimer un commentaire  
@@ -17,11 +18,13 @@ Rechercher une personne
 Suivre un utilisateur
 Commenter un utilisateur  
 * Supprimer un commentaire sur son profil
+
 Signaler un utilisateur  
 Gestion des favoris  
 * Ajouter un article au favoris  
 * Visualisé tous les favoris  
 * Modifier les articles favoris  
 * Supprimer un article favoris
+
 Récupération de mots de passe
 

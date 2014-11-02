@@ -1,8 +1,9 @@
 Gestion des utilisateur
-Création d’un utilisateur
-Visualisé le profil d’un utilisateur
-Modifier son propre profil
-Supprimer son compte
+
+  -Création d’un utilisateur
+  -Visualisé le profil d’un utilisateur
+  -Modifier son propre profil
+  -Supprimer son compte
 Gestion des article
 Création d’un article(photo, description, style, sexe)
 Consulté les articles existant

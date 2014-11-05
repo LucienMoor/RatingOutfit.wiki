@@ -1,3 +1,4 @@
 Welcome to the RatingOutfit wiki!
 
-[fonctionnalité](fonctionnality)
+[Fonctionnalité](fonctionnality)  
+[Draft](Draft)

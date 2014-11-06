@@ -1,12 +1,12 @@
 Gestion des utilisateur  
 *   Création d’un utilisateur  
-*   Visualisé le profil d’un utilisateur  
+*   Visualiser le profil d’un utilisateur  
 *   Modifier son propre profil  
 *   Supprimer son compte  
 
 Gestion des article  
 * Création d’un article(photo, description, style, sexe)  
-* Consulté les articles existant  
+* Consulter les articles existant  
 * Modifier un article déjà posté  
 * Supprimer un article
 
@@ -22,7 +22,7 @@ Commenter un utilisateur
 Signaler un utilisateur  
 Gestion des favoris  
 * Ajouter un article au favoris  
-* Visualisé tous les favoris  
+* Visualiser tous les favoris  
 * Modifier les articles favoris  
 * Supprimer un article favoris
 

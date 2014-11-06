@@ -15,7 +15,7 @@ Commenter un article
 Supprimer un commentaire  
 Rechercher par article(description,style,note,sexe)
 Rechercher une personne  
-Suivre un utilisateur
+Suivre un utilisateur  
 Commenter un utilisateur  
 * Supprimer un commentaire sur son profil
 

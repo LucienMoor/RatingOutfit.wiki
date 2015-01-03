@@ -7,3 +7,10 @@ LucienMoor        |maison          |lucien.moor@he-arc.ch |Suisse            |02
 Articles:  
 Title               |Description             |nb de votes  |nbde points|style         |genre  
 Mon slip du samedi  | Petit slip sexy qui... |1            |5          |sous-vêtement |Men
+
+
+
+Articles Favoris:
+
+Users              | Titre de l'article
+LucienMoor         | Mon slip du samedi

@@ -35,7 +35,7 @@
 
        /userComments : TODO BUG !!!
        /userComments/{id} : display the user comment corresponding to the id
-       */userComments/create : TODO BUG !!!
+      */userComments/create : TODO BUG !!!
        /allUserComment/{id} : display all the comments of the user (the receiver, not the one who wrote it) corresponding to the id
 
       */contact : display all the contact to the authenticated user
@@ -60,7 +60,7 @@
        */report : report an user
 
        /auth/login : log in the user if the pseudo and the password are correct, otherwise redirect to the login form with the input
-       */auth/logout : log out the user
+      */auth/logout : log out the user
 
        /password/remind : send a email to the user with a link for reset his password
        /password/reset : if the token is valid, reset the password

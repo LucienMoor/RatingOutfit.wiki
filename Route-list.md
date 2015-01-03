@@ -29,21 +29,21 @@
        /password/remind : display the remind password form
        /password/reset/{token} : display the reset password form, the password reset request will be accepted only if the token is valid. The link including the valid token is send by email by the remind password form
 
-       /articleComment : TODO BUG !!!
-       /articleComment/{id} : TODO BUG !!!
-      */articleComment/create : TODO BUG !!!
+       /articleComment : display all the articles comments but must be accessed via the article view
+       /articleComment/{id} : display the article comment corresponding to the id but must be accessed via the article view
+      */articleComment/create : display the form for create a new article comment but must be accessed via the article view
 
-       /userComments : TODO BUG !!!
+       /userComments : display all the user comments but must be accessed via the user view
        /userComments/{id} : display the user comment corresponding to the id
-      */userComments/create : TODO BUG !!!
+      */userComments/create : display the form for create a new user comment but must be accessed via the user view
        /allUserComment/{id} : display all the comments of the user (the receiver, not the one who wrote it) corresponding to the id
 
       */contact : display all the contact to the authenticated user
-       /contact/{id} : TODO BUG !!!
+       /contact/{id} : display the contact corresponding to the id but must be accessed via the user view
        /contactList/{id} : display all the contacts of the user corresponding to the id
 
       */articleFavorite : display all the favorites articles to the authenticated user
-       /articleFavorite/{id} : TODO BUG !!!
+       /articleFavorite/{id} : display the favorite article corresponding to the id but must be accessed via the user view
        /articleList/{id} : display all the favorites articles of the user corresponding to the id
 
 ### With POST :

@@ -13,7 +13,7 @@ With GET :
 /user : display all the user
 /user/{id} : display the profile of the user corresponding to the id
 /user/create : display the form for create a new user (inscription form)
-/user/{id}/edit : display the form for edit the profile of the user corresponding to the id
+/user/{id}/edit : display the form for edit the user corresponding to the id
 
 /login : display the login form
 /auth/login : like above
@@ -39,6 +39,33 @@ With GET :
 /articleFavorite/{id} : TODO BUG !!!
 /articleList/{id} : display all the favorites articles of the user corresponding to the id
 
+With POST :
 
+/articleDetail : store the article created with the creation form (.../create) 
+/user : store the user created with the creation form (.../create) 
+/articleComment : store the article comment created with the creation form (.../create) 
+/userComments : store the user comment created with the creation form (.../create) 
+/contact : store the contact created with the creation form (.../create) 
+/articleFavorite : store the favorite article created with the creation form (.../create) 
 
+/upVote : add a vote to an article
 
+/report : report an user
+
+/auth/login : log in the user if the pseudo and the password are correct, otherwise redirect to the login form with the input
+/auth/logout : log out the user
+
+/password/remind : send a email to the user with a link for reset his password
+/password/reset : if the token is valid, reset the password
+
+with PUT/PATCH :
+
+/articleDetail/{id} : update the article edited with the edition form (.../{id}/edit)
+/user/{id} : update the user edited with the edition form (.../{id}/edit)
+
+with DELETE :
+
+/articleDetail/{id} : delete the article corresponding to the id
+/user/{id} : delete the user corresponding to the id
+/contact/{id} : delete the contact corresponding to the id
+/articleFavorite/{id} : delete the favorite article (only the "mark") corresponding to the id

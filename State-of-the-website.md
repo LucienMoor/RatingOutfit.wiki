@@ -14,3 +14,8 @@ Articles Favoris:
 
 Users              | Titre de l'article
 LucienMoor         | Mon slip du samedi
+
+Commentaires utilisateur:
+
+User              | Texte              | Date
+LucienMoor        | Amazing !!!        | 2015-01-03 18:57:00

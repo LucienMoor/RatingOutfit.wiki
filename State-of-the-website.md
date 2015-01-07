@@ -45,4 +45,4 @@ LucienMoor | LucienMoor    | Amazing !!!        | 2015-01-03 18:57:00
 Commentaires articles:                                                                                  
 Article    | Rédacteur     | Texte              | Date                              
 Lego me    | Batman        | I'm awesome !!!    | 2015-01-07 20:18:23   
-Mon Slip...| Lea           | Bel homme !        | 2015-01-07 21:56:55
+Mon slip...| Lea           | Bel homme !        | 2015-01-07 21:56:55

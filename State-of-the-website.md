@@ -7,7 +7,7 @@ JoeButikofer      |hackMe          |joe.butikofer@he-arc.ch|Suisse            |1
 
 Articles:  
 Title               |Description             |nb de votes  |nbde points|style         |genre  
-Mon slip du samedi  | Petit slip sexy qui... |2            |5          |sous-vêtement |Men
+Mon slip du samedi  | Petit slip sexy qui... |2            |6          |sous-vêtement |Men                       
 The Doppler Effect  | I'm not a zebra, I'... |1            |5          |Costume       |Unisex
 
 

@@ -14,7 +14,6 @@ Voter pour un article(maximum 1 fois)
 Commenter un article  
 Supprimer un commentaire  
 Rechercher par article(description,style,note,sexe)
-Rechercher une personne  
 ajouter utilisateur dans la liste des contacts  
 Commenter un utilisateur  
 * Supprimer un commentaire sur son profil

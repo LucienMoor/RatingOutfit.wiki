@@ -16,8 +16,12 @@ Lego me             | Not really an outfit...|1            |5          |Costume 
 
 Articles Favoris:
 
-Users              | Titre de l'article                                                                       
-LucienMoor         | Mon slip du samedi                                                                              
+Users       | Createur        | Titre de l'article                                                                       
+LucienMoor  | LucienMoor      | Mon slip du samedi
+JoeButikofer| Batman          | Lego me                                       
+Batman      | Batman          | My first suit                                                 
+Batman      | Batman          | Better suit                                               
+Batman      | Batman          | Lego me                                                                        
 
 Contact:
 

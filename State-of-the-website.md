@@ -29,7 +29,8 @@ LucienMoor  | LucienMoor      | Mon slip du samedi
 JoeButikofer| Batman          | Lego me                                       
 Batman      | Batman          | My first suit                                                 
 Batman      | Batman          | Better suit                                               
-Batman      | Batman          | Lego me                                                                        
+Batman      | Batman          | Lego me   
+Lea         | LucienMoor      | Mon slip du samedi                                                                        
 
 Contact:
 

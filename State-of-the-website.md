@@ -33,6 +33,6 @@ Commentaires utilisateur:
 User       | Rédacteur     | Texte              | Date                                                                      
 LucienMoor | LucienMoor    | Amazing !!!        | 2015-01-03 18:57:00
 
-Commentaires articles:
+Commentaires articles:                                                                                  
 Article    | Rédacteur     | Texte              | Date                              
 Lego me    | Batman        | I'm awesome !!!    | 2015-01-07 20:18:23

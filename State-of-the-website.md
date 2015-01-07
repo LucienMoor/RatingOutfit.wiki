@@ -9,8 +9,10 @@ Batman            |imBatman        |joebutikofer@gmail.com |Gotham city       |1
 Articles:  
 Title               |Description             |nb de votes  |nbde points|style         |genre  
 Mon slip du samedi  | Petit slip sexy qui... |2            |6          |sous-vêtement |Men                       
-The Doppler Effect  | I'm not a zebra, I'... |1            |5          |Costume       |Unisex
-
+The Doppler Effect  | I'm not a zebra, I'... |1            |5          |Costume       |Unisex                     
+My first suit       | No comment             |1            |1          |Costume       |Men                         
+Better suit         | A badass Suit          |1            |5          |Costume       |Men                            
+Lego me             | Not really an outfit...|1            |5          |Costume       |Child
 
 Articles Favoris:
 

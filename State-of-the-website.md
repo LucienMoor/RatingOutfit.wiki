@@ -1,7 +1,8 @@
 Users:  
 Pseudo            |Password        |EMail                  |Country           |BD                  
 LucienMoor        |maison          |lucien.moor@he-arc.ch  |Suisse            |02.03.1993                        
-JoeButikofer      |hackMe          |joe.butikofer@he-arc.ch|Suisse            |14.02.1994
+JoeButikofer      |hackMe          |joe.butikofer@he-arc.ch|Suisse            |14.02.1994                            
+Batman            |imBatman        |joebutikofer@gmail.com |Gotham city       |19.02.1980
 
 
 

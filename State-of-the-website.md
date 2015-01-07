@@ -1,7 +1,7 @@
 Accès base de données:                                                                    
 
 login : root                                                                
-password : ""
+pas de password
 
 
 Users:  

@@ -8,8 +8,8 @@ Users:
 Pseudo            |Password        |EMail                  |Country           |BD                  
 LucienMoor        |maison          |lucien.moor@he-arc.ch  |Suisse            |02.03.1993                        
 JoeButikofer      |hackMe          |joe.butikofer@he-arc.ch|Suisse            |14.02.1994                            
-Batman            |imBatman        |joebutikofer@gmail.com |Gotham city       |19.02.1980
-Lea               |poulet          |lea.demuralt@gmail.com |Suisse       |09.01.1990
+Batman            |imBatman        |joebutikofer@gmail.com |Gotham city       |19.02.1980    
+Lea               |poulet          |lea.demuralt@gmail.com |Suisse            |09.01.1990
 
 
 
@@ -19,7 +19,7 @@ Mon slip du samedi  | Petit slip sexy qui... |2            |6          |sous-vê
 The Doppler Effect  | I'm not a zebra, I'... |1            |5          |Costume       |Unisex                     
 My first suit       | No comment             |1            |1          |Costume       |Men                         
 Better suit         | A badass Suit          |1            |5          |Costume       |Men                            
-Lego me             | Not really an outfit...|1            |5          |Costume       |Child
+Lego me             | Not really an outfit...|1            |5          |Costume       |Child   
 Shop Staff          | Cutie spring outfit <3 |1            |5          |Robes         |Women
 
 Articles Favoris:

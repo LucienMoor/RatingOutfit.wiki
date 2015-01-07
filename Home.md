@@ -6,4 +6,4 @@ Welcome to the RatingOutfit wiki!
 
 [Routes List](route list)
 
-[Etat du site](route list)
+[Etat du site](State of the website)

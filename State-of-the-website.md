@@ -1,3 +1,9 @@
+Accès base de données:
+
+login : root
+password : ""
+
+
 Users:  
 Pseudo            |Password        |EMail                  |Country           |BD                  
 LucienMoor        |maison          |lucien.moor@he-arc.ch  |Suisse            |02.03.1993                        

@@ -5,3 +5,5 @@ Welcome to the RatingOutfit wiki!
 [Schéma](schema)
 
 [Routes List](route list)
+
+[Etat du site](route list)
